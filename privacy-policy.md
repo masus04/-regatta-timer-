@@ -8,20 +8,23 @@
 
 # Regatta Timer Privacy Policy
 
-**Effective Date:** 17.12.2026  
+**Effective Date:** 26.12.2026  
 **Developer:** Masus  
 
 ## Introduction
 This policy explains what Regatta Timer does with your data, on your Android phone and on your Wear OS watch.
 
 ## Data Collection and Sharing
-Regatta Timer **does not** collect or share any personal data. Everything it keeps stays **on your device**, and is deleted when you uninstall the app.
+Regatta Timer **does not** collect or share any personal data. It keeps what it stores **on your device**, and uninstalling the app deletes it there. The one copy elsewhere is Android's own backup, if you use it (see **Android Backup**).
 
 ## Location
 When **Use Location** is on, the app reads your position while a countdown or race is running. It uses it on your device, for your speed and course, your speed at the start and your average speed. Your location **never leaves your device**.
 
 ## On Your Device
-The app keeps your settings and the start time you chose. If a later version keeps your race results, they stay on your device too. None of it is sent anywhere.
+The app keeps your settings and the start time you chose. If a later version keeps your race results, they stay on your device too. The app sends none of it anywhere.
+
+## Android Backup
+If backup is switched on in your device's settings, Android may copy what the app keeps (your settings, the start time you chose, and the race count and dates that decide when it asks for a rating) to your Google account, or to a new device when you set it up. Android does this, not the app, and we can't see the copy. After you reinstall the app, Android may bring it back. Your location is never part of it, as the app doesn't store it. You can switch backup off, or delete it, in Android's settings and your Google account.
 
 ## Notifications
 The app shows the running countdown or race as a notification.
